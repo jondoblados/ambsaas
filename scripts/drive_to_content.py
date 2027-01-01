@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-drive_to_hugo.py - Convert Google Docs in the LIVE Drive folder into Hugo content.
+drive_to_content.py - Convert Google Docs in the LIVE Drive folder into site content (Markdown + images).
 
 Rule: what is in the LIVE folder is what is on the website.
   LIVE/Posts/*  -> content/posts/<slug>/index.md  (+ images)
@@ -287,7 +287,7 @@ def recover_positioned_images(body, images, html_text):
 
 # --------------------------------------------------------------------------- conversion
 def convert(doc, kind, drive, used_paths, section=None, landing=False):
-    """Write one Doc as a Hugo page bundle. Returns (record, errors).
+    """Write one Doc as a page bundle (a folder with its Markdown and images). Returns (record, errors).
 
     kind     "post" or "page"
     section  for pages inside a sub-folder of LIVE/Pages: {"slug", "title"}; None = top level

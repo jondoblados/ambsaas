@@ -58,7 +58,7 @@ jobs:
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
           LIVE_FOLDER_ID: ${{ vars.LIVE_FOLDER_ID }}
-        run: python scripts/drive_to_hugo.py build
+        run: python scripts/drive_to_content.py build
 
       - name: Commit generated content
         if: steps.sync.outcome == 'success'
@@ -159,4 +159,4 @@ jobs:
         if: steps.report.outcome == 'success'
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
-        run: python3 scripts/drive_to_hugo.py comment
+        run: python3 scripts/drive_to_content.py comment
