@@ -2,6 +2,11 @@
 
 Changes to the AMBSAAS website, including work done outside the code. Newest first.
 
+## 2027-01-01 - Converter renamed
+
+- Renamed `scripts/drive_to_hugo.py` to `scripts/drive_to_content.py` and removed its references to Hugo, which this site
+  no longer uses. The workflow, README and code comments point to the new name. How Docs are converted has not changed.
+
 ## 2027-01-01 - Everything moves into this repository
 
 - Moved the Next.js site here from `jondoblados/poc` (branch `poc2`, commit `e9f4bd0`), as a clean copy without its history.

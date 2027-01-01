@@ -10,18 +10,18 @@ from **Actions > Publish from Google Drive > Run workflow**:
 
 ```
 Google Docs (Drive LIVE folder)
-  1. scripts/drive_to_hugo.py build   Docs → content/ + data/, committed to main (audit trail and rollback)
+  1. scripts/drive_to_content.py build   Docs → content/ + data/, committed to main (audit trail and rollback)
   2. skip the rest if this commit is already live (scheduled runs only; reads /ambsaas/build.json)
   3. npm ci && npm run build
        scripts/prepare-images.mjs     images → WebP (max 1200 px) + JPG social previews, with dimensions
        lib/content.ts                 reads front matter + Markdown, renders and sanitises HTML (raw HTML dropped)
        app/                           React layouts: home, pages, sections with drop-down menus, posts, RSS
   4. deploy to GitHub Pages → /ambsaas/
-  5. scripts/drive_to_hugo.py comment "Published: <link>" or "Could not publish: <reasons>" on each changed Doc
+  5. scripts/drive_to_content.py comment "Published: <link>" or "Could not publish: <reasons>" on each changed Doc
 ```
 
-Do not edit `content/` or `data/` by hand: the next run overwrites them from Google Drive. The converter keeps its
-original name; its output format (Markdown with front matter) is what `lib/content.ts` reads.
+Do not edit `content/` or `data/` by hand: the next run overwrites them from Google Drive. The converter
+writes Markdown with front matter, which `lib/content.ts` reads.
 
 ## Google Drive access
 

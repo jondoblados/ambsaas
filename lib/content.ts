@@ -1,4 +1,4 @@
-// Reads the page bundles that scripts/drive_to_hugo.py writes from Google Docs (content/**/index.md,
+// Reads the page bundles that scripts/drive_to_content.py writes from Google Docs (content/**/index.md,
 // content/**/_index.md) and turns them into a renderer-independent model for the Next.js pages.
 // The Drive converter is unchanged; only the website layer moved from Hugo templates to React.
 import fs from "node:fs";
