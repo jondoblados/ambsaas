@@ -11,5 +11,13 @@ Changes to the AMBSAAS website, including work done outside the code. Newest fir
 - Doc comments now link to `/ambsaas/`. Saved page addresses were updated so the move does not re-comment on every Doc.
 - `gcp_setup.sh` now gives this repository access to Google Drive.
 - Removed the footer link to the Hugo POC.
-- Outside the code: backed up `jondoblados/poc` (all branches, live pages, settings) to
-  `~/Perplexity/backups/poc-2027-01-01` on Jon's Mac, ahead of deleting that repository.
+- Fixed: the Resources section (main page, Professional Services, Student Mentoring) now appears on `/ambsaas/`. It had
+  been missing because `poc` ignored any folder named `resources/`, a Hugo setting, so its content was never committed.
+
+Outside the code:
+
+- Backed up `jondoblados/poc` (all branches, live pages, settings) to `~/Perplexity/backups/poc-2027-01-01` on Jon's Mac.
+- Gave this repository access to Google Drive (Google Cloud provider `ambsaas-repo`) and set its three repository variables.
+- Turned off the Drive sync in `poc`, then confirmed a Doc edit reached `/ambsaas/` with a single "Published" comment.
+- Deleted `jondoblados/poc`. `https://jon.doblados.net/poc/` is offline, so links to it in older Doc comments no longer work.
+- Removed the old Google Cloud provider `poc-repo`, which had let `poc` sign in to Google Drive.
