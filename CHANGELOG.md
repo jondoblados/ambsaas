@@ -20,3 +20,4 @@ Outside the code:
 - Gave this repository access to Google Drive (Google Cloud provider `ambsaas-repo`) and set its three repository variables.
 - Turned off the Drive sync in `poc`, then confirmed a Doc edit reached `/ambsaas/` with a single "Published" comment.
 - Deleted `jondoblados/poc`. `https://jon.doblados.net/poc/` is offline, so links to it in older Doc comments no longer work.
+- Removed the old Google Cloud provider `poc-repo`, which had let `poc` sign in to Google Drive.
