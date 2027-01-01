@@ -43,7 +43,7 @@ It is advantageous to be a protean careerist who never stops learning. Stay conn
 
 #### Financial Markets & China Interest Groups
 
-Financial Markets & China Interest Groups are 2 specially-curated Telegram interest groups to gather like-minded individuals to discuss key economical and financial topics, improving literacy and awareness. [Contact secretariat](https://jon.doblados.net/poc/contact-us/) for participation.
+Financial Markets & China Interest Groups are 2 specially-curated Telegram interest groups to gather like-minded individuals to discuss key economical and financial topics, improving literacy and awareness. [Contact secretariat](https://jon.doblados.net/ambsaas/contact-us/) for participation.
 
 ![](image6.png)
 
