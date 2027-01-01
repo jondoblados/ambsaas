@@ -9,7 +9,7 @@ driveId: "1fQG8gFj7rSeOmaGqMtrWhX410HE_rR7eU0z1pButizU"
 ---
 ## **About AMBSAAS**
 
-Established in November 2003, the Alliance Manchester Business School Alumni Association of Singapore (AMBSAAS) holds a unique distinction in our institution’s global history: it is one of only two alumni associations worldwide formed specifically for MBS graduates prior to the transition toward broader University of Manchester (UOM) alumni networks.
+(Updated Dec 2026). Established in November 2003, the Alliance Manchester Business School Alumni Association of Singapore (AMBSAAS) holds a unique distinction in our institution’s global history: it is one of only two alumni associations worldwide formed specifically for MBS graduates prior to the transition toward broader University of Manchester (UOM) alumni networks.
 
 With over two decades of community, leadership, and impact behind us, having celebrated our landmark 20th anniversary, AMBSAAS continues to serve as a vital bridge for Manchester alumni across Singapore. Over the years, dedicated alumni have generously volunteered on the Council to host technical and academic evening talks, social gatherings, community fundraisers, the annual Manchester Day of Action, and high-value networking sessions. Many have also given back by sharing their experiences and insights with prospective and incoming MBA candidates, reinforcing the strong culture of mentorship that defines the Manchester journey.
 
