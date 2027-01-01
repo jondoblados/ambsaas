@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+# generated at build time by scripts/prepare-images.mjs
+public/
+lib/image-manifest.json
+.publish/
+__pycache__/
